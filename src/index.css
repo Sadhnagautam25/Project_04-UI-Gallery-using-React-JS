@@ -1,0 +1,8 @@
+@import "tailwindcss";
+@import url('https://fonts.googleapis.com/css2?family=Kaushan+Script&display=swap');
+
+#logo{
+    font-family: "Kaushan Script", cursive;
+    font-size: 20px;
+    font-weight: 600;
+}
